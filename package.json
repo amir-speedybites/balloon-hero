@@ -1,0 +1,1 @@
+{"description":"Balloon Hero Unity WebGL game","engines":{"node":">=18"},"main":"server.js","name":"balloon-hero","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}
